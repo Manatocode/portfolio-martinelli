@@ -111,9 +111,9 @@ function Portfolio() {
         <section id="trajetoria">
           <h2><span>01</span>Trajetória</h2>
           <div>
-            <p>Na análise de negócios em uma empresa de tecnologia, acompanhei propostas, indicadores e processos comerciais com o apoio de um CRM.</p>
-            <p>Também trabalhei com indicadores de vendas, sistemas ERP, estoque, controle financeiro e coordenação de equipes.</p>
-            <p>Hoje, estudo como construir o software que dá suporte a essas rotinas.</p>
+            <p>Minha trajetória profissional começou longe das linhas de código. Ao longo dos anos, tive a oportunidade de trabalhar com gestão de equipes, operações, controle financeiro e análise de indicadores. Essas experiências me ensinaram a lidar com pessoas, assumir responsabilidades e compreender os desafios que fazem parte do dia a dia de uma empresa.</p>
+            <p>Ao atuar na área de negócios de uma empresa de tecnologia, passei a conhecer mais de perto a relação entre os sistemas e as necessidades reais das organizações. Acompanhei processos comerciais, propostas e projetos, conhecendo diferentes realidades empresariais e percebendo o quanto a tecnologia pode transformar a maneira como trabalhamos.</p>
+            <p>Quero levar comigo tudo aquilo que aprendi antes de ingressar na tecnologia. Acredito que compreender as necessidades de um negócio e as dificuldades de quem utiliza um sistema é tão importante quanto saber desenvolvê-lo. É essa combinação de experiências que desejo transformar no meu diferencial profissional.</p>
           </div>
         </section>
         <section id="competencias">
