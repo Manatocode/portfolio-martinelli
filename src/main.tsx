@@ -73,7 +73,7 @@ function Apresentacao() {
         <p className="rotulo">Tecnologia &amp; Negócios</p>
         <h1>Gabriel Martinelli</h1>
         <p className="resumo">
-          Da análise de negócios ao desenvolvimento de software. Estou em transição para TI e curso Análise e Desenvolvimento de Sistemas na Universidade Católica de Santos.
+          Gosto de entender como as coisas funcionam e descobrir como elas podem funcionar melhor. Estudo Análise e Desenvolvimento de Sistemas e busco, por meio dos meus projetos, unir conhecimento técnico à experiência que construí no mundo dos negócios.
         </p>
         <div className="acoes">
           <a className="botao" href="#projetos">Ver projetos <span aria-hidden="true">↓</span></a>
