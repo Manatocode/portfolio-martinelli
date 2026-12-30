@@ -82,6 +82,7 @@ footer { font-size: .9rem; padding: 2rem 0 }
 }
 
 @media (max-width: 550px) {
+  .marca { margin-inline: auto }
   header { gap: .6rem; padding: 1rem 0 .55rem }
   nav { width: 100%; justify-content: space-between; gap: .45rem; font-size: .875rem }
   dl div { grid-template-columns: 1fr; gap: .15rem }
